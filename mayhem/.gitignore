@@ -1,0 +1,2 @@
+# build.sh output (objects, generated header, binaries); removed by `git clean -ffdX`
+out/

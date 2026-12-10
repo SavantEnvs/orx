@@ -1,0 +1,5 @@
+Command.Add 2 3
+Command.Multiply (1, 2, 3) 2
+> Command.GetUpperCaseString abc
+Command.GetStringLength <
+Math.Add 1.5 2.25
