@@ -1,0 +1,9 @@
+Command.ToSpherical (1, 1, 1)
+Command.FromRGBToHSV (1, 0.5, 0)
+Command.Clamp 5 0 3
+Command.Lerp 0 10 0.5
+Command.Remap 0 1 0 100 0.25
+Command.GetStringID orx
+Command.Hash orx
+Command.Compare abc abd
+Command.Return (1, 2)

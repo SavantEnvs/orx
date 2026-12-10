@@ -1,0 +1,7 @@
+Config.CreateSection S
+Config.SetValue S K "hello world"
+Config.GetValue S K
+Config.GetListCount S K
+Command.If true yes no
+Command.Evaluate "Command.Add 4 5"
+Command.GetSubString abcdef 1 3

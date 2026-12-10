@@ -1,0 +1,9 @@
+project: savantenvs/orx
+target: fuzz-orx-config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-orx-config/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fuzz_orx_config
+    libfuzzer: true
+    timeout: 10
